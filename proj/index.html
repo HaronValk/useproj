@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Поле веществ — Барабан</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Поле веществ</h1>
+    <div class="wheel-container">
+      <canvas id="wheel"></canvas>
+      <div class="pointer">&#9650;</div>
+    </div>
+    <button id="spinBtn">ТОРЧАТЬ</button>
+  </div>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal-overlay">
+    <div class="modal-content">
+      <canvas id="modal-fireworks"></canvas>
+      <div id="modal-text"></div>
+      <button id="closeModal">OK</button>
+    </div>
+  </div>
+  <script src="wheel.js"></script>
+</body>
+</html>
